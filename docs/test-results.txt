@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: 6 городов и параметры запроса
+ok 1 - 6 городов и параметры запроса
+  ---
+  duration_ms: 0.974785
+  type: 'test'
+  ...
+# Subtest: Offline mock
+ok 2 - Offline mock
+  ---
+  duration_ms: 0.716992
+  type: 'test'
+  ...
+# Subtest: Неизвестный код
+ok 3 - Неизвестный код
+  ---
+  duration_ms: 0.251299
+  type: 'test'
+  ...
+# Subtest: Нет города
+ok 4 - Нет города
+  ---
+  duration_ms: 0.476432
+  type: 'test'
+  ...
+# Subtest: Недоступная сеть
+ok 5 - Недоступная сеть
+  ---
+  duration_ms: 0.361337
+  type: 'test'
+  ...
+# Subtest: HTTP ошибка до JSON
+ok 6 - HTTP ошибка до JSON
+  ---
+  duration_ms: 0.182045
+  type: 'test'
+  ...
+# Subtest: Некорректный ответ
+ok 7 - Некорректный ответ
+  ---
+  duration_ms: 0.23306
+  type: 'test'
+  ...
+# Subtest: Успех через имитацию fetch
+ok 8 - Успех через имитацию fetch
+  ---
+  duration_ms: 0.439765
+  type: 'test'
+  ...
+# Subtest: Пустой прогноз
+ok 9 - Пустой прогноз
+  ---
+  duration_ms: 0.505036
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 82.871079
